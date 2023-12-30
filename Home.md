@@ -1,6 +1,6 @@
 # 组件配置
 * clone `Online-appointment-registration-platform`项目
-`cd ~ && git clone https://github.com/behappy-project/behappy-docker-application.git`
+``
 * 创建mysql，并初始化一些表结构和数据
 `cd behappy-docker-application/ && docker-compose -f mysql/docker-compose.yml up -d`
 * 启动其他组件
