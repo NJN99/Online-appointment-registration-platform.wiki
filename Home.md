@@ -1,4 +1,4 @@
- #组件配置
+# 组件配置
 * clone `Online-appointment-registration-platform`项目
 `cd ~ && git clone https://github.com/behappy-project/behappy-docker-application.git`
 * 创建mysql，并初始化一些表结构和数据
