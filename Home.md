@@ -28,6 +28,7 @@ behappy-hospital-admin
 地址：http://localhost:9528/
 
 医院接口模拟管理系统
+
 地址：http://localhost:9998/
 
 Nacos控制台
@@ -39,6 +40,7 @@ Nacos控制台
 密码：nacos
 
 sentinel dashboard
+
 地址：http://192.168.56.100:8858/
 
 账户：sentinel
@@ -46,6 +48,7 @@ sentinel dashboard
 密码：sentinel
 
 druid控制台
+
 地址：[http://localhost:{服务端口}/druid/login.html](http://localhost:%7B%E6%9C%8D%E5%8A%A1%E7%AB%AF%E5%8F%A3%7D/druid/login.html)
 
 账户：admin
@@ -63,6 +66,7 @@ xxl job admin
 密码：123456
 
 spring boot admin
+
 地址：http://localhost:8203/
 
 账户：root
@@ -77,6 +81,7 @@ canal manager
 密码：123456
 
 rabbitMQ manager
+
 地址：http://192.168.56.100:15672/
 
 账户：root
