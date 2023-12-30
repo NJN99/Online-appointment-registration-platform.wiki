@@ -56,9 +56,11 @@ druid控制台
 密码：admin
 
 spring doc地址
+
 地址：http://localhost:8088/swagger-ui.html
 
 xxl job admin
+
 地址：http://192.168.56.100:8080/xxl-job-admin/
 
 账户：admin
