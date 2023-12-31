@@ -12,13 +12,13 @@
 
 # 服务配置+启动
 * 先后端项目，必须启动的模块
-> BehappyCmnApplication
-BehappyGatewayApplication
-BehappyHospApplication
-BehappyManagerApplication
-BehappyMsmApplication
-BehappyOrderApplication
-BehappyUserApplication
+`BehappyCmnApplication`
+`BehappyGatewayApplication`
+`BehappyHospApplication`
+`ehappyManagerApplicatio`
+`BehappyMsmApplication`
+`BehappyOrderApplication`
+`BehappyUserApplication`
 * 后前端项目
 `npm install && npm run dev`
 # 各服务地址一览
