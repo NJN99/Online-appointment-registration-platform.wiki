@@ -89,6 +89,7 @@ spring boot admin
 密码：root
 
 canal manager
+
 地址：http://192.168.56.100:8089/
 
 账户：admin
