@@ -7,11 +7,11 @@
 > `docker-compose -f redis/docker-compose.yml up -d && docker-compose -f mongo/docker-compose.yml up -d && docker-compose -f rabbitmq/docker-compose.yaml up -d && docker-compose -f nacos/docker-compose.yml up -d && docker-compose -f sentinel/docker-compose.yml up -d && docker-compose -f xxl-job-admin/docker-compose.yml up -d && docker-compose -f canal/docker-compose.yml up -d && docker-compose -f seata/docker-compose.yml up -d`
 * docker-compose方式启动seata
 > `docker-compose -f seata/docker-compose.yml up -d`
-# 服务配置+启动
-* 先后端项目，必须启动的模块
-
 
 ***
+
+# 服务配置+启动
+* 先后端项目，必须启动的模块
 `BehappyCmnApplication
 
 BehappyGatewayApplication
@@ -26,10 +26,11 @@ BehappyOrderApplication
 
 BehappyUserApplication`
 
-***
-
 * 后前端项目
 `npm install && npm run dev`
+
+***
+
 # 各服务地址一览
 behappy-hospital-user
 
