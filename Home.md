@@ -2,7 +2,7 @@
 * clone `Online-appointment-registration-platform`项目
 > `cd ~ && git clone https://github.com/behappy-project/behappy-docker-application.git`
 * 创建mysql，并初始化一些表结构和数据
-`cd behappy-docker-application/ && docker-compose -f mysql/docker-compose.yml up -d`
+> `cd behappy-docker-application/ && docker-compose -f mysql/docker-compose.yml up -d`
 * 启动其他组件
 `docker-compose -f redis/docker-compose.yml up -d && docker-compose -f mongo/docker-compose.yml up -d && docker-compose -f rabbitmq/docker-compose.yaml up -d && docker-compose -f nacos/docker-compose.yml up -d && docker-compose -f sentinel/docker-compose.yml up -d && docker-compose -f xxl-job-admin/docker-compose.yml up -d && docker-compose -f canal/docker-compose.yml up -d && docker-compose -f seata/docker-compose.yml up -d`
 * docker-compose方式启动seata
