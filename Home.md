@@ -9,6 +9,7 @@
 > `docker-compose -f seata/docker-compose.yml up -d`
 # 服务配置+启动
 * 先后端项目，必须启动的模块
+
 `BehappyCmnApplication
 BehappyGatewayApplication
 BehappyHospApplication
@@ -17,7 +18,9 @@ BehappyMsmApplication
 BehappyOrderApplication
 BehappyUserApplication`
 * 后前端项目
+
 `npm install && npm run dev`
+
 # 各服务地址一览
 behappy-hospital-user
 
