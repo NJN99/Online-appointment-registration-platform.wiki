@@ -12,6 +12,7 @@
 
 # 服务配置+启动
 * 先后端项目，必须启动的模块
+
 `BehappyCmnApplication`
 
 `BehappyGatewayApplication`
