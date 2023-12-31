@@ -9,12 +9,18 @@
 > `docker-compose -f seata/docker-compose.yml up -d`
 # 服务配置+启动
 * 先后端项目，必须启动的模块
-> `BehappyCmnApplication
+`BehappyCmnApplication
+
 BehappyGatewayApplication
+
 BehappyHospApplication
+
 BehappyManagerApplication
+
 BehappyMsmApplication
+
 BehappyOrderApplication
+
 BehappyUserApplication`
 * 后前端项目
 `npm install && npm run dev`
